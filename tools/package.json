@@ -1,0 +1,8 @@
+{
+  "name": "fakedeafen-tools",
+  "private": true,
+  "description": "Draws the FakeDeafen pictures and runs its browser tests on an invented Discord.",
+  "type": "module",
+  "scripts": { "capture": "node capture.mjs" },
+  "devDependencies": { "playwright": "^1.50.0" }
+}
